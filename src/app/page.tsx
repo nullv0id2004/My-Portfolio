@@ -4,7 +4,15 @@ import { motion, useScroll, useSpring } from 'framer-motion';
 import { ExternalLink, Code2, Database, BrainCircuit, Layout } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 
-const softwareProjects = [
+type Project = {
+  title: string;
+  description: string;
+  tech: string[];
+  github?: string;
+  link?: string;
+};
+
+const softwareProjects: Project[] = [
   {
     title: 'Solo Suite',
     description: 'A unified workspace for providers and clients to manage tasks, jobs, portfolios, invoices, and reviews. Features smart AI tools.',
@@ -19,7 +27,7 @@ const softwareProjects = [
   }
 ];
 
-const aiProjects = [
+const aiProjects: Project[] = [
   {
     title: 'Realtime Image Upscaling and Super-Resolution Model',
     description: 'An advanced computer vision project focusing on image sharpening using knowledge distillation techniques.',
